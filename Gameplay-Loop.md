@@ -1,0 +1,1 @@
+The gameplay loop is simple, try to complete the levels as quickly as possible (lower time increases score) while gaining the most score (coins or something). Completing a level will make the player move to the next level, this continues until the player has beaten the game.
