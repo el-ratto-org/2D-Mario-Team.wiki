@@ -1,0 +1,13 @@
+Minimum requirements:
+  - Player sprite & animations
+  - Enemy sprite & animations
+  - Number of lives sprites and UI
+  - Score UI
+  - World tile sprites
+  - World object sprites
+  - Menu button sprites
+  - World background sprites
+  - Parallax animations
+  - Menu background sprites
+  - Fonts
+  - Level transition background & animation
