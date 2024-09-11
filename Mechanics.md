@@ -1,5 +1,5 @@
 Minimum requirements:
-  - Player movement
+  - **Player movement**
   - World / Environment
   - Player & World interaction
   - Enemies
